@@ -2,30 +2,76 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon"  href="/logo_expenzo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Expenzo</title>
+    
+    <!-- 1. Favicon & Canonical URL -->
+    <link rel="icon" type="image/png" href="/logo_expenzo.png" />
+    <!-- Note: Aapna asli domain hamesha yahan likhein -->
+    <link rel="canonical" href="https://expenzo-tracker.vercel.app/" />
+
+    <!-- 2. Primary SEO Meta Tags -->
+    <title>Expenzo - Smart Expense Tracker & Budget Planner</title>
+    <meta name="description" content="Take control of your money with Expenzo. Track daily expenses, set smart monthly budgets, monitor income, and master your personal finances effortlessly." />
+    <meta name="keywords" content="expense tracker, budget planner, money manager, track spending, personal finance app, daily expense tracker, budget tracker, income and expense, Expenzo" />
+    <meta name="author" content="Expenzo" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- 3. Open Graph / Facebook / WhatsApp / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://expenzo-tracker.vercel.app/" />
+    <meta property="og:title" content="Expenzo - Smart Expense Tracker & Budget Planner" />
+    <meta property="og:description" content="Track your daily spending, manage budgets, and achieve your financial goals easily with Expenzo." />
+    <meta property="og:image" content="https://expenzo-tracker.vercel.app/logo_expenzo.png" />
+    <meta property="og:site_name" content="Expenzo" />
+
+    <meta name="google-site-verification" content="9pkShq0hqzpqZ2F1idb2RcGRqw1tzcQgq4E4SI_vGDI" />
+    <!-- 4. Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Expenzo - Smart Expense Tracker & Budget Planner" />
+    <meta name="twitter:description" content="Track daily spending, manage budgets, and achieve financial goals easily with Expenzo." />
+    <meta name="twitter:image" content="https://expenzo-tracker.vercel.app/logo_expenzo.png" />
+
+    <!-- 5. Schema Markup (Google ko batane ke liye ki yeh ek Finance/Expense Web App hai) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "website",
+      "name": "Expenzo",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web, Android, iOS",
+      "description": "Expenzo is a smart expense tracker and personal budget management application.",
+      "url": "https://expenzo-tracker.vercel.app",
+      "logo": "https://expenzo-tracker.vercel.app/logo_expenzo.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
-     <script type="text/javascript">
-    (function (l) {
-      if (l.search[1] === "/") {
-        var decoded = l.search
-          .slice(1)
-          .split("&")
-          .map(function (s) {
-            return s.replace(/~and~/g, "&");
-          })
-          .join("?");
-        window.history.replaceState(
-          null,
-          null,
-          l.pathname.slice(0, -1) + decoded + l.hash
-        );
-      }
-    })(window.location);
-  </script>
+    
+    <!-- Aapka Single Page App (SPA) Routing Script -->
+    <script type="text/javascript">
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
   </body>
 </html>
