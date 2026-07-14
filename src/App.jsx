@@ -15,6 +15,8 @@ import Signup from './pages/Signup'
 import Login from './pages/Login'
 import Profile from './pages/Profile'
 import ScrollToTop from './ScrollToTop'
+import About from './pages/About'
+import PrivacyPolicy from './pages/PrivacyPolicy'
 
 
 function App() {
@@ -56,6 +58,14 @@ function App() {
         <Route 
         path="/profile"
         element={<Profile />}
+        />
+        <Route 
+        path="/about"
+        element={<About />}
+        />
+        <Route 
+        path="/privacy-policy"
+        element={<PrivacyPolicy />}
         />
       </Routes>
     </Router>

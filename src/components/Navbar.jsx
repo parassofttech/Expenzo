@@ -60,6 +60,16 @@ const navLinks = [
     path: "/statistics",
     icon: BarChart3,
   },
+  {
+    name: "About",
+    path: "/about",
+    icon: BarChart3,
+  },
+  {
+    name: "Privacy Policy",
+    path: "/privacy-policy",
+    icon: BarChart3,
+  },
 
 ];
 
@@ -254,36 +264,9 @@ const Navbar = () => {
             {/* Right Side */}
 
             <div className="flex absolute right-20  lg:hidden items-center gap-2">
-              <button
-                onClick={() => setDarkMode(!darkMode)}
-                className="h-8 sm:h-11 w-7 sm:w-11  rounded-xl bg-slate-100 dark:bg-slate-700 flex items-center justify-center hover:scale-105 transition"
-              >
-                {darkMode ? (
-                  <Sun size={20} className="text-yellow-400" />
-                ) : (
-                  <Moon size={20} />
-                )}
-              </button>
+              
 
-              {/* Notification */}
-
-              <button className="relative max-sm:hidden h-11 w-11 rounded-xl bg-slate-100 dark:text-white dark:bg-slate-900 flex items-center justify-center hover:scale-105 transition">
-
-                <Bell size={20} />
-
-                <span className="absolute top-2 right-2 h-2.5 w-2.5 rounded-full bg-red-500"></span>
-
-              </button>
-
-              {/* Settings */}
-
-              <Link
-                onClick={() => setMobileMenu(false)}
-                to="/settings"
-                className="h-8 sm:h-11 w-7 sm:w-11  rounded-xl bg-slate-100 dark:text-white dark:bg-slate-900 flex items-center justify-center hover:scale-105 transition"
-              >
-                <Settings size={20} />
-              </Link>
+             
               <div className="lg:hidden  items-center gap-3">
                 {user ? (
                   <>
@@ -378,6 +361,38 @@ const Navbar = () => {
                 );
               })}
 
+             
+
+             <div
+                onClick={() => setDarkMode(!darkMode)}
+                className=" h-11 w-40  rounded-xl p-3 bg-slate-100 dark:bg-slate-700 flex items-center justify-center hover:scale-105 transition "
+              >
+                {darkMode ? (
+                  <Sun size={20} className="text-yellow-400  " />
+                ) : (
+                  <Moon size={20} />
+                  
+                )}
+               <span className="flex  "> Dark /Light mode</span>
+              </div>
+            <div className="relative  h-11 w-30 rounded-xl bg-slate-100 dark:text-white dark:bg-slate-900 flex p-3 hover:scale-105 transition">
+
+                <Bell size={20} />
+
+                <span className="">Setting</span>
+
+              </div>
+
+              {/* Settings */}
+
+              <Link
+                onClick={() => setMobileMenu(false)}
+                to="/settings"
+                className=" h-11 w-30   rounded-xl bg-slate-100 dark:text-white dark:bg-slate-900 flex p-3 hover:scale-105 transition"
+              >
+                <Settings size={20} />
+                <span className="">Setting</span>
+              </Link>
 
 
               <div className=" sm:w-[40%]">
